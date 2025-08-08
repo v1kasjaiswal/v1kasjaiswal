@@ -8,16 +8,16 @@
 
 <div align="center">
   <span>
-    <img src="./images/welcome.png" style="width: 85%; height: auto;"/>
-    <img src="./images/wave.gif" style="height: 55px; width: 55px;"/>
+    <img src="./images/welcome.png" width="85%"/>
+    <img src="./images/wave.gif" width="6%"/>
   </span>
 </div>
 
 ---
 
 <p align="left">
-  <img src="./images/aboutme.png" width="20%" />
-  <img src="./images/aboutme.gif" width="35px"/>
+  <img src="./images/aboutme.png" width="23%" />
+  <img src="./images/aboutme.gif" width="4%"/>
 </p>
 
 🔥 Continuously improving my skills in **NodeJS, ExpressJS, TypeScript, NestJS, and React Native**  
@@ -35,20 +35,19 @@
 ---
 
 <p align="left">
-  <img src="./images/techstack.png" width="43%" />
-  <img src="./images/rocket.gif" width="40px"/>
+  <img src="./images/techstack.png" width="50%" />
+  <img src="./images/rocket.gif" width="5%"/>
 </p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,nest,react,tailwind,redux,jest,kotlin,python,fastapi,html,css,git,githubactions,postgres,rabbitmq,mongodb,mysql,redis,prisma,vercel,graphql,docker,aws,vscode,postman,firebase,supabase" alt="Tech Stack" />
 </p>
 
-
 ---
 
 <p align="left">
-  <img src="./images/stats.png" width="25%" />
-  <img src="./images/plant.gif" width="35px"/>
+  <img src="./images/stats.png" width="30%" />
+  <img src="./images/plant.gif" width="5%"/>
 </p>
 
 <div align="center">
@@ -61,8 +60,8 @@
 ---
 
 <p align="left">
-  <img src="./images/connect.png" width="35%" />
-  <img src="./images/comet.gif" width="40px"/>
+  <img src="./images/connect.png" width="40%" />
+  <img src="./images/comet.gif" width="5%"/>
 </p>
 
 <p align="center">
@@ -87,6 +86,6 @@
 
 <h4 align="center">
     <strong>Made with 
-    <img src="./images/512.gif" alt="💖" width="18px"> 
+    <img src="./images/512.gif" alt="💖" width="2.5%"> 
     by Vikas Jaiswal (ValiantX)</strong>
 </h4>
