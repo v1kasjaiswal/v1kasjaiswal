@@ -54,7 +54,7 @@
 
 <img src="./images/2.gif" width="100%"/>
 
-<img src="./images/download.gif" width="100%"/>
+<!-- <img src="./images/download.gif" width="100%"/> -->
 
 </td>
 </tr>
@@ -126,19 +126,19 @@
 
 <hr style="margin-top: 30px; border: none; height: 2px; background: linear-gradient(to right, #a9a9a9, #d9d9d9, #f2f2f2, #d9d9d9, #a9a9a9);"/>
 
-<p align="left" style="margin-top: -5px;">
+<!-- <p align="left" style="margin-top: -5px;">
   <img src="./images/connect.png" width="47%" />
   <img src="./images/fire.gif" width="3%"/>
-</p>
+</p> -->
 
-<table style="border: none; border-collapse: collapse;">
+<!-- <table style="border: none; border-collapse: collapse;">
 <tr>
-<td width="60%" valign="top" style="border: none;">
+<td width="60%" valign="top" style="border: none;"> -->
 
 <!-- <div align="center">
 
 <div align="left" style="width: 60%; display: inline-block; vertical-align: top;"> -->
-
+<!-- 
 <p align="left">
   <a href="mailto:v1kasjaiswal@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white"/>
@@ -152,7 +152,7 @@
 <a href="https://medium.com/@v1kasjaiswal" target="_blank">
     <img src="https://img.shields.io/badge/Medium-12100E.svg?style=for-the-badge&logo=Medium&logoColor=white"/>
   </a>
-</p>
+</p> -->
 
 <!-- </div>
 
@@ -163,7 +163,7 @@
 </div>
 
 </div> -->
-
+<!-- 
 </td>
 <td width="40%" valign="top" style="border: none;">
 
@@ -179,4 +179,48 @@
   <img src="./images/512.gif" width="3%" style="vertical-align: middle; margin: 0 -25px 5px"/>
   <img src="./images/footer.png" width="70%" style="vertical-align: middle; margin: 0;"/>
   <img src="./images/512.gif" width="3%" style="vertical-align: middle; margin: 0 -25px 5px"/>
+</div> -->
+
+<p align="left">
+  <img src="./images/connect.png" width="47%" style="vertical-align: middle;"/>
+  <img src="./images/fire.gif" width="3%" style="vertical-align: middle;"/>
+</p>
+
+<table style="border: none; border-collapse: collapse;">
+<tr>
+<td width="60%" valign="top" style="border: none; padding-right: 20px;">
+
+<p align="left">
+  <a href="mailto:v1kasjaiswal@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/v1kasjaiswal" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/v1kasjaiswal" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-FF0069.svg?style=for-the-badge&logo=Instagram&logoColor=white"/>
+  </a>
+</p>
+
+<p align="left">
+<a href="https://medium.com/@v1kasjaiswal" target="_blank">
+    <img src="https://img.shields.io/badge/Medium-12100E.svg?style=for-the-badge&logo=Medium&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+<td width="40%" valign="top" style="border: none;">
+
+<img src="./images/@melonmarklee.gif" width="100%"/>
+
+</td>
+</tr>
+</table>
+
+<hr style="margin-top: 25px; border: none; height: 2px; background: linear-gradient(to right, #a9a9a9, #d9d9d9, #f2f2f2, #d9d9d9, #a9a9a9);"/>
+
+<div align="center">
+  <img src="./images/512.gif" width="3%"/>
+  <img src="./images/footer.png" width="70%"/>
+  <img src="./images/512.gif" width="3%"/>
 </div>
