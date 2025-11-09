@@ -21,21 +21,28 @@
   <img src="./images/aboutme.gif" width="3%" style="margin-left: -7px;"/>
 </p>
 
-<div align="left" style="display: inline-block; width: 58%; vertical-align: top; line-height: 1.6;">
+<div align="center">
 
-<!-- 
-🔥 Continuously improving my skills in **NodeJS, ExpressJS, TypeScript, NestJS, and React Native** <br><br>
-🌱 Building **scalable APIs, mobile applications, and powerful backend systems** <br><br>
-🚀 Utilizing databases like **PostgreSQL, MongoDB, MySQL, and Redis** for efficient data handling <br><br>
-🎯 Specializing in **real-time applications, WebSockets, Notifications, and performance-optimized APIs** <br>
-✨ Open to **collaborations on exciting project ideas, startups, opportunities, and internships** <br><br>
-🐬 Constantly learning and adapting to **newly evolving technologies and industrial tech trends** 💻 -->
+<div align="left" style="width: 60%; display: inline-block; vertical-align: top;">
+
+✦ 𝐇𝐢, 𝐈'𝐦 𝐕𝐢𝐤𝐚𝐬 𝐉𝐚𝐢𝐬𝐰𝐚𝐥, 𝐚 𝐂𝐨𝐦𝐩𝐮𝐭𝐞𝐫 𝐒𝐜𝐢𝐞𝐧𝐜𝐞 𝐆𝐫𝐚𝐝 (𝐕𝐄𝐒𝐀𝐒𝐂’𝟐𝟒) 𝐚𝐧𝐝 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐩𝐮𝐫𝐬𝐮𝐢𝐧𝐠 𝐦𝐲 𝐌𝐚𝐬𝐭𝐞𝐫 𝐨𝐟 𝐂𝐨𝐦𝐩𝐮𝐭𝐞𝐫 𝐀𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 (𝐌𝐂𝐀) 𝐚𝐭 𝐕𝐄𝐒𝐈𝐓’𝟐𝟕.
+
+✦ 𝐈'𝐦 𝐝𝐞𝐞𝐩𝐥𝐲 𝐩𝐚𝐬𝐬𝐢𝐨𝐧𝐚𝐭𝐞 𝐚𝐛𝐨𝐮𝐭 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐩𝐨𝐰𝐞𝐫𝐟𝐮𝐥, 𝐞𝐟𝐟𝐢𝐜𝐢𝐞𝐧𝐭 & 𝐬𝐜𝐚𝐥𝐚𝐛𝐥𝐞 𝐛𝐚𝐜𝐤𝐞𝐧𝐝 𝐬𝐲𝐬𝐭𝐞𝐦𝐬 𝐭𝐡𝐚𝐭 𝐚𝐜𝐭 𝐚𝐬 𝐜𝐨𝐫𝐞 𝐚𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭𝐮𝐫𝐞 𝐛𝐞𝐡𝐢𝐧𝐝 𝐦𝐨𝐝𝐞𝐫𝐧 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬.
+
+✦ 𝐌𝐲 𝐜𝐨𝐫𝐞 𝐭𝐞𝐜𝐡-𝐬𝐭𝐚𝐜𝐤 𝐢𝐧𝐜𝐥𝐮𝐝𝐞𝐬 𝐉𝐚𝐯𝐚𝐬𝐜𝐫𝐢𝐩𝐭, 𝐍𝐨𝐝𝐞𝐉𝐒, 𝐄𝐱𝐩𝐫𝐞𝐬𝐬𝐉𝐒, 𝐓𝐲𝐩𝐞𝐒𝐜𝐫𝐢𝐩𝐭, 𝐏𝐨𝐬𝐭𝐠𝐫𝐞𝐒𝐐𝐋, 𝐌𝐨𝐧𝐠𝐨𝐃𝐁, 𝐌𝐲𝐒𝐐𝐋, 𝐑𝐞𝐝𝐢𝐬, 𝐃𝐨𝐜𝐤𝐞𝐫, 𝐚𝐧𝐝 𝐦𝐨𝐫𝐞.
+
+✦ 𝐂𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲, 𝐈'𝐦 𝐥𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐚𝐧𝐝 𝐞𝐱𝐩𝐥𝐨𝐫𝐢𝐧𝐠 𝐦𝐨𝐫𝐞 𝐚𝐛𝐨𝐮𝐭 𝐌𝐢𝐜𝐫𝐨𝐬𝐞𝐫𝐯𝐢𝐜𝐞𝐬 𝐀𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭𝐮𝐫𝐞, 𝐍𝐞𝐬𝐭𝐉𝐒, 𝐀𝐖𝐒, 𝐃𝐚𝐭𝐚 𝐒𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞𝐬 & 𝐀𝐥𝐠𝐨𝐫𝐢𝐭𝐡𝐦𝐬 𝐚𝐧𝐝 𝐒𝐲𝐬𝐭𝐞𝐦 𝐃𝐞𝐬𝐢𝐠𝐧 𝐭𝐨 𝐞𝐧𝐡𝐚𝐧𝐜𝐞 𝐦𝐲 𝐛𝐚𝐜𝐤𝐞𝐧𝐝 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐬𝐤𝐢𝐥𝐥𝐬.
+
+✦ 𝐈'𝐦 𝐨𝐩𝐞𝐧 𝐭𝐨 𝐢𝐧𝐭𝐞𝐫𝐧𝐬𝐡𝐢𝐩𝐬, 𝐡𝐚𝐜𝐤𝐚𝐭𝐡𝐨𝐧𝐬 & 𝐫𝐞𝐬𝐞𝐚𝐫𝐜𝐡 𝐜𝐨𝐥𝐥𝐚𝐛𝐨𝐫𝐚𝐭𝐢𝐨𝐧𝐬. 𝐈'𝐦 𝐚𝐥𝐰𝐚𝐲𝐬 𝐞𝐚𝐠𝐞𝐫 𝐭𝐨 𝐜𝐨𝐧𝐧𝐞𝐜𝐭 𝐰𝐢𝐭𝐡 𝐥𝐢𝐤𝐞-𝐦𝐢𝐧𝐝𝐞𝐝 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥𝐬 𝐚𝐧𝐝 𝐥𝐞𝐚𝐫𝐧𝐞𝐫𝐬 𝐭𝐨 𝐬𝐡𝐚𝐫𝐞 𝐢𝐝𝐞𝐚𝐬 𝐚𝐧𝐝 𝐠𝐫𝐨𝐰 𝐭𝐨𝐠𝐞𝐭𝐡𝐞𝐫.
 
 </div>
 
+<div align="right" style="width: 38%; display: inline-block; vertical-align: top;">
 
-<div align="right" style="display: inline-block; width: 40%; vertical-align: middle;">
-  <img src="./images/developer.png" width="100%"/>
+<img src="./images/2.gif" width="100%"/>
+
+</div>
+
 </div>
 
 <hr style="margin-top: 30px; border: none; height: 2px; background: linear-gradient(to right, #a9a9a9, #d9d9d9, #f2f2f2, #d9d9d9, #a9a9a9);"/>
@@ -109,8 +116,11 @@
   <img src="./images/fire.gif" width="3%"/>
 </p>
 
+<div align="center">
 
-<p align="center">
+<div align="left" style="width: 60%; display: inline-block; vertical-align: top;">
+
+<p align="left">
   <a href="mailto:v1kasjaiswal@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
@@ -120,7 +130,20 @@
   <a href="https://www.instagram.com/v1kasjaiswal" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-FF0069.svg?style=for-the-badge&logo=Instagram&logoColor=white"/>
   </a>
+<a href="https://medium.com/@v1kasjaiswal" target="_blank">
+    <img src="https://img.shields.io/badge/Medium-12100E.svg?style=for-the-badge&logo=Medium&logoColor=white"/>
+  </a>
 </p>
+
+</div>
+
+<div align="right" style="width: 38%; display: inline-block; vertical-align: top;">
+
+<img src="./images/@melonmarklee.gif" width="100%"/>
+
+</div>
+
+</div>
 
 <hr style="margin-top: 25px; border: none; height: 2px; background: linear-gradient(to right, #a9a9a9, #d9d9d9, #f2f2f2, #d9d9d9, #a9a9a9);"/>
 
