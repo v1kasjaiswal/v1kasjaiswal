@@ -219,8 +219,8 @@
 
 <hr style="margin-top: 25px; border: none; height: 2px; background: linear-gradient(to right, #a9a9a9, #d9d9d9, #f2f2f2, #d9d9d9, #a9a9a9);"/>
 
-<div align="center">
-  <img src="./images/512.gif" width="3%"/>
-  <img src="./images/footer.png" width="70%"/>
-  <img src="./images/512.gif" width="3%"/>
+<div align="center" style="margin-top: -5px;">
+  <img src="./images/512.gif" width="3%" align="middle"/>
+  <img src="./images/footer.png" width="70%" align="middle"/>
+  <img src="./images/512.gif" width="3%" align="middle"/>
 </div>
