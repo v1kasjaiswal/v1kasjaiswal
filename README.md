@@ -21,9 +21,13 @@
   <img src="./images/aboutme.gif" width="3%" style="margin-left: -7px;"/>
 </p>
 
-<div align="center">
+<table style="border: none; border-collapse: collapse;">
+<tr>
+<td width="60%" valign="top" style="border: none;">
 
-<div align="left" style="width: 60%; display: inline-block; vertical-align: top;">
+<!-- <div align="center">
+
+<div align="left" style="width: 60%; display: inline-block; vertical-align: top;"> -->
 
 ✦ 𝐇𝐢, 𝐈'𝐦 𝐕𝐢𝐤𝐚𝐬 𝐉𝐚𝐢𝐬𝐰𝐚𝐥, 𝐚 𝐂𝐨𝐦𝐩𝐮𝐭𝐞𝐫 𝐒𝐜𝐢𝐞𝐧𝐜𝐞 𝐆𝐫𝐚𝐝 (𝐕𝐄𝐒𝐀𝐒𝐂’𝟐𝟒) 𝐚𝐧𝐝 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐩𝐮𝐫𝐬𝐮𝐢𝐧𝐠 𝐦𝐲 𝐌𝐚𝐬𝐭𝐞𝐫 𝐨𝐟 𝐂𝐨𝐦𝐩𝐮𝐭𝐞𝐫 𝐀𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 (𝐌𝐂𝐀) 𝐚𝐭 𝐕𝐄𝐒𝐈𝐓’𝟐𝟕.
 
@@ -35,7 +39,7 @@
 
 ✦ 𝐈'𝐦 𝐨𝐩𝐞𝐧 𝐭𝐨 𝐢𝐧𝐭𝐞𝐫𝐧𝐬𝐡𝐢𝐩𝐬, 𝐡𝐚𝐜𝐤𝐚𝐭𝐡𝐨𝐧𝐬 & 𝐫𝐞𝐬𝐞𝐚𝐫𝐜𝐡 𝐜𝐨𝐥𝐥𝐚𝐛𝐨𝐫𝐚𝐭𝐢𝐨𝐧𝐬. 𝐈'𝐦 𝐚𝐥𝐰𝐚𝐲𝐬 𝐞𝐚𝐠𝐞𝐫 𝐭𝐨 𝐜𝐨𝐧𝐧𝐞𝐜𝐭 𝐰𝐢𝐭𝐡 𝐥𝐢𝐤𝐞-𝐦𝐢𝐧𝐝𝐞𝐝 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥𝐬 𝐚𝐧𝐝 𝐥𝐞𝐚𝐫𝐧𝐞𝐫𝐬 𝐭𝐨 𝐬𝐡𝐚𝐫𝐞 𝐢𝐝𝐞𝐚𝐬 𝐚𝐧𝐝 𝐠𝐫𝐨𝐰 𝐭𝐨𝐠𝐞𝐭𝐡𝐞𝐫.
 
-</div>
+<!-- </div>
 
 <div align="right" style="width: 38%; display: inline-block; vertical-align: top;">
 
@@ -43,7 +47,18 @@
 
 </div>
 
-</div>
+</div> -->
+
+</td>
+<td width="40%" valign="top" style="border: none;">
+
+<img src="./images/2.gif" width="100%"/>
+
+<img src="./images/download.gif" width="100%"/>
+
+</td>
+</tr>
+</table>
 
 <hr style="margin-top: 30px; border: none; height: 2px; background: linear-gradient(to right, #a9a9a9, #d9d9d9, #f2f2f2, #d9d9d9, #a9a9a9);"/>
 
@@ -116,9 +131,13 @@
   <img src="./images/fire.gif" width="3%"/>
 </p>
 
-<div align="center">
+<table style="border: none; border-collapse: collapse;">
+<tr>
+<td width="60%" valign="top" style="border: none;">
 
-<div align="left" style="width: 60%; display: inline-block; vertical-align: top;">
+<!-- <div align="center">
+
+<div align="left" style="width: 60%; display: inline-block; vertical-align: top;"> -->
 
 <p align="left">
   <a href="mailto:v1kasjaiswal@gmail.com">
@@ -135,7 +154,7 @@
   </a>
 </p>
 
-</div>
+<!-- </div>
 
 <div align="right" style="width: 38%; display: inline-block; vertical-align: top;">
 
@@ -143,7 +162,16 @@
 
 </div>
 
-</div>
+</div> -->
+
+</td>
+<td width="40%" valign="top" style="border: none;">
+
+<img src="./images/@melonmarklee.gif" width="100%"/>
+
+</td>
+</tr>
+</table>
 
 <hr style="margin-top: 25px; border: none; height: 2px; background: linear-gradient(to right, #a9a9a9, #d9d9d9, #f2f2f2, #d9d9d9, #a9a9a9);"/>
 
