@@ -186,9 +186,8 @@
   <img src="./images/fire.gif" width="3%" style="vertical-align: middle;"/>
 </p>
 
-<table style="border: none; border-collapse: collapse;">
-<tr>
-<td width="60%" valign="top" style="border: none; padding-right: 20px;">
+<table width="100%" style="border: none; border-collapse: collapse;">
+<tr><td width="60%" valign="middle" style="border: none; padding: 30px;">
 
 <p align="left">
   <a href="mailto:v1kasjaiswal@gmail.com">
@@ -209,7 +208,7 @@
 </p>
 
 </td>
-<td width="40%" valign="top" style="border: none;">
+<td width="40%" valign="middle" style="border: none; padding: 30px;">
 
 <img src="./images/@melonmarklee.gif" width="100%"/>
 
