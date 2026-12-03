@@ -1,225 +1,128 @@
-<p align="center" style="margin-bottom: 0px;">
-  <img src="./images/background.gif" width="100%"/>
-</p>
-
-<p align="right" style="margin-bottom: 10px; margin-top: 5px;">
-  <img src="./images/username.png" width="15%"/>
-</p>
-
-<div align="center" style="margin-top: -5px;">
-  <span>
-    <img src="./images/wave.gif" width="5%"/>
-    <img src="./images/welcome.png" width="85%"/>
-    <img src="./images/sparkle.gif" width="5%"/>
-  </span>
-</div>
-
-<hr style="margin-top: 20px; border: none; height: 2px; background: linear-gradient(to right, #a9a9a9, #d9d9d9, #f2f2f2, #d9d9d9, #a9a9a9);"/>
-
-<p align="left" style="margin-top: -5px;">
-  <img src="./images/aboutme.png" width="47%" style="margin-left: -13px;"/>
-  <img src="./images/aboutme.gif" width="3%" style="margin-left: -7px;"/>
-</p>
-
-<table style="border: none; border-collapse: collapse;">
-<tr>
-<td width="60%" valign="top" style="border: none;">
-
-<!-- <div align="center">
-
-<div align="left" style="width: 60%; display: inline-block; vertical-align: top;"> -->
-
-✦ 𝐇𝐢, 𝐈'𝐦 𝐕𝐢𝐤𝐚𝐬 𝐉𝐚𝐢𝐬𝐰𝐚𝐥, 𝐚 𝐂𝐨𝐦𝐩𝐮𝐭𝐞𝐫 𝐒𝐜𝐢𝐞𝐧𝐜𝐞 𝐆𝐫𝐚𝐝 (𝐕𝐄𝐒𝐀𝐒𝐂’𝟐𝟒) 𝐚𝐧𝐝 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐩𝐮𝐫𝐬𝐮𝐢𝐧𝐠 𝐦𝐲 𝐌𝐚𝐬𝐭𝐞𝐫 𝐨𝐟 𝐂𝐨𝐦𝐩𝐮𝐭𝐞𝐫 𝐀𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 (𝐌𝐂𝐀) 𝐚𝐭 𝐕𝐄𝐒𝐈𝐓’𝟐𝟕.
-
-✦ 𝐈'𝐦 𝐝𝐞𝐞𝐩𝐥𝐲 𝐩𝐚𝐬𝐬𝐢𝐨𝐧𝐚𝐭𝐞 𝐚𝐛𝐨𝐮𝐭 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐩𝐨𝐰𝐞𝐫𝐟𝐮𝐥, 𝐞𝐟𝐟𝐢𝐜𝐢𝐞𝐧𝐭 & 𝐬𝐜𝐚𝐥𝐚𝐛𝐥𝐞 𝐛𝐚𝐜𝐤𝐞𝐧𝐝 𝐬𝐲𝐬𝐭𝐞𝐦𝐬 𝐭𝐡𝐚𝐭 𝐚𝐜𝐭 𝐚𝐬 𝐜𝐨𝐫𝐞 𝐚𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭𝐮𝐫𝐞 𝐛𝐞𝐡𝐢𝐧𝐝 𝐦𝐨𝐝𝐞𝐫𝐧 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬.
-
-✦ 𝐌𝐲 𝐜𝐨𝐫𝐞 𝐭𝐞𝐜𝐡-𝐬𝐭𝐚𝐜𝐤 𝐢𝐧𝐜𝐥𝐮𝐝𝐞𝐬 𝐉𝐚𝐯𝐚𝐬𝐜𝐫𝐢𝐩𝐭, 𝐍𝐨𝐝𝐞𝐉𝐒, 𝐄𝐱𝐩𝐫𝐞𝐬𝐬𝐉𝐒, 𝐓𝐲𝐩𝐞𝐒𝐜𝐫𝐢𝐩𝐭, 𝐏𝐨𝐬𝐭𝐠𝐫𝐞𝐒𝐐𝐋, 𝐌𝐨𝐧𝐠𝐨𝐃𝐁, 𝐌𝐲𝐒𝐐𝐋, 𝐑𝐞𝐝𝐢𝐬, 𝐃𝐨𝐜𝐤𝐞𝐫, 𝐚𝐧𝐝 𝐦𝐨𝐫𝐞.
-
-✦ 𝐂𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲, 𝐈'𝐦 𝐥𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐚𝐧𝐝 𝐞𝐱𝐩𝐥𝐨𝐫𝐢𝐧𝐠 𝐦𝐨𝐫𝐞 𝐚𝐛𝐨𝐮𝐭 𝐌𝐢𝐜𝐫𝐨𝐬𝐞𝐫𝐯𝐢𝐜𝐞𝐬 𝐀𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭𝐮𝐫𝐞, 𝐍𝐞𝐬𝐭𝐉𝐒, 𝐀𝐖𝐒, 𝐃𝐚𝐭𝐚 𝐒𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞𝐬 & 𝐀𝐥𝐠𝐨𝐫𝐢𝐭𝐡𝐦𝐬 𝐚𝐧𝐝 𝐒𝐲𝐬𝐭𝐞𝐦 𝐃𝐞𝐬𝐢𝐠𝐧 𝐭𝐨 𝐞𝐧𝐡𝐚𝐧𝐜𝐞 𝐦𝐲 𝐛𝐚𝐜𝐤𝐞𝐧𝐝 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐬𝐤𝐢𝐥𝐥𝐬.
-
-✦ 𝐈'𝐦 𝐨𝐩𝐞𝐧 𝐭𝐨 𝐢𝐧𝐭𝐞𝐫𝐧𝐬𝐡𝐢𝐩𝐬, 𝐡𝐚𝐜𝐤𝐚𝐭𝐡𝐨𝐧𝐬 & 𝐫𝐞𝐬𝐞𝐚𝐫𝐜𝐡 𝐜𝐨𝐥𝐥𝐚𝐛𝐨𝐫𝐚𝐭𝐢𝐨𝐧𝐬. 𝐈'𝐦 𝐚𝐥𝐰𝐚𝐲𝐬 𝐞𝐚𝐠𝐞𝐫 𝐭𝐨 𝐜𝐨𝐧𝐧𝐞𝐜𝐭 𝐰𝐢𝐭𝐡 𝐥𝐢𝐤𝐞-𝐦𝐢𝐧𝐝𝐞𝐝 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥𝐬 𝐚𝐧𝐝 𝐥𝐞𝐚𝐫𝐧𝐞𝐫𝐬 𝐭𝐨 𝐬𝐡𝐚𝐫𝐞 𝐢𝐝𝐞𝐚𝐬 𝐚𝐧𝐝 𝐠𝐫𝐨𝐰 𝐭𝐨𝐠𝐞𝐭𝐡𝐞𝐫.
-
-<!-- </div>
-
-<div align="right" style="width: 38%; display: inline-block; vertical-align: top;">
-
-<img src="./images/2.gif" width="100%"/>
-
-</div>
-
-</div> -->
-
-</td>
-<td width="40%" valign="top" style="border: none;">
-
-<img src="./images/2.gif" width="100%"/>
-
-<!-- <img src="./images/download.gif" width="100%"/> -->
-
-</td>
-</tr>
-</table>
-
-<hr style="margin-top: 30px; border: none; height: 2px; background: linear-gradient(to right, #a9a9a9, #d9d9d9, #f2f2f2, #d9d9d9, #a9a9a9);"/>
-
-<p align="left" style="margin-top: -10px;">
-  <img src="./images/techstack.png" width="47%" />
-  <img src="./images/comet.gif" width="4%"/>
-</p>
-
-<p align="left" style="line-height: 1.6;">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=JavaScript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge&logo=TypeScript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-5FA04E.svg?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express-000000.svg?style=for-the-badge&logo=Express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=Python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NestJS-E0234E.svg?style=for-the-badge&logo=NestJS&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248.svg?style=for-the-badge&logo=MongoDB&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JSON%20Web%20Tokens-000000.svg?style=for-the-badge&logo=JSON-Web-Tokens&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=MySQL&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1.svg?style=for-the-badge&logo=PostgreSQL&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cloudinary-3448C5.svg?style=for-the-badge&logo=Cloudinary&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37.svg?style=for-the-badge&logo=Postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032.svg?style=for-the-badge&logo=Git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26.svg?style=for-the-badge&logo=HTML5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS-663399.svg?style=for-the-badge&logo=CSS&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF.svg?style=for-the-badge&logo=Kotlin&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Android-3DDC84.svg?style=for-the-badge&logo=Android&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=Android-Studio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600.svg?style=for-the-badge&logo=RabbitMQ&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-FF4438.svg?style=for-the-badge&logo=Redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED.svg?style=for-the-badge&logo=Docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JSON-000000.svg?style=for-the-badge&logo=JSON&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GraphQL-E10098.svg?style=for-the-badge&logo=GraphQL&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel-000000.svg?style=for-the-badge&logo=Vercel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB.svg?style=for-the-badge&logo=React&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4.svg?style=for-the-badge&logo=Tailwind-CSS&logoColor=white"/>
-  <img src="https://img.shields.io/badge/.ENV-ECD53F.svg?style=for-the-badge&logo=dotenv&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Resend-000000.svg?style=for-the-badge&logo=Resend&logoColor=white"/>
-</p>
-
-<hr style="margin-top: 25px; border: none; height: 2px; background: linear-gradient(to right, #a9a9a9, #d9d9d9, #f2f2f2, #d9d9d9, #a9a9a9);"/>
-
-<p align="left" style="margin-top: -10px;">
-  <img src="./images/stats.png" width="47%" />
-  <img src="./images/plant.gif" width="4%"/>
-</p>
-
-<p align="center" style="margin-top: 20px;">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=v1kasjaiswal&theme=aura" width="100%" />
-</p>
-
 <p align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=v1kasjaiswal&theme=aura" width="49%" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=v1kasjaiswal&theme=aura" width="49%" />
+  <img src="./images/background.gif" width="100%" alt="Banner"/>
 </p>
 
-<p align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=v1kasjaiswal&theme=aura" width="49%" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=v1kasjaiswal&theme=aura&utcOffset=8" width="49%" />
+<p align="right">
+  𝐯𝟏𝐤𝐚𝐬𝐣𝐚𝐢𝐬𝐰𝐚𝐥
 </p>
-
-<p align="center" style="margin-top: 20px;">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=v1kasjaiswal&theme=aura&hide_border=true" width="99%" alt="v1kasjaiswal streak stats" />
-</p>
-
-<hr style="margin-top: 30px; border: none; height: 2px; background: linear-gradient(to right, #a9a9a9, #d9d9d9, #f2f2f2, #d9d9d9, #a9a9a9);"/>
-
-<!-- <p align="left" style="margin-top: -5px;">
-  <img src="./images/connect.png" width="47%" />
-  <img src="./images/fire.gif" width="3%"/>
-</p> -->
-
-<!-- <table style="border: none; border-collapse: collapse;">
-<tr>
-<td width="60%" valign="top" style="border: none;"> -->
-
-<!-- <div align="center">
-
-<div align="left" style="width: 60%; display: inline-block; vertical-align: top;"> -->
-<!-- 
-<p align="left">
-  <a href="mailto:v1kasjaiswal@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/v1kasjaiswal" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/v1kasjaiswal" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-FF0069.svg?style=for-the-badge&logo=Instagram&logoColor=white"/>
-  </a>
-<a href="https://medium.com/@v1kasjaiswal" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-12100E.svg?style=for-the-badge&logo=Medium&logoColor=white"/>
-  </a>
-</p> -->
-
-<!-- </div>
-
-<div align="right" style="width: 38%; display: inline-block; vertical-align: top;">
-
-<img src="./images/@melonmarklee.gif" width="100%"/>
-
-</div>
-
-</div> -->
-<!-- 
-</td>
-<td width="40%" valign="top" style="border: none;">
-
-<img src="./images/@melonmarklee.gif" width="100%"/>
-
-</td>
-</tr>
-</table>
-
-<hr style="margin-top: 25px; border: none; height: 2px; background: linear-gradient(to right, #a9a9a9, #d9d9d9, #f2f2f2, #d9d9d9, #a9a9a9);"/>
 
 <div align="center">
-  <img src="./images/512.gif" width="3%" style="vertical-align: middle; margin: 0 -25px 5px"/>
-  <img src="./images/footer.png" width="70%" style="vertical-align: middle; margin: 0;"/>
-  <img src="./images/512.gif" width="3%" style="vertical-align: middle; margin: 0 -25px 5px"/>
-</div> -->
+  <h3>
+    👋 𝐇𝐞𝐲𝐲! 𝐖𝐞𝐥𝐜𝐨𝐦𝐞 𝐭𝐨 𝐦𝐲 𝐆𝐢𝐭𝐇𝐮𝐛 𝐑𝐞𝐚𝐥𝐌 ✨
+  </h3>
+</div>
 
-<p align="left">
-  <img src="./images/connect.png" width="47%" style="vertical-align: middle;"/>
-  <img src="./images/fire.gif" width="3%" style="vertical-align: middle;"/>
-</p>
+<hr/>
 
-<table width="100%" style="border: none; border-collapse: collapse;">
-<tr><td width="60%" valign="middle" style="border: none; padding: 30px;">
+<h4>
+  𝐀𝐛𝐨𝐮𝐭 𝐌𝐞 👨‍💻
+</h4>
 
-<p align="left">
-  <a href="mailto:v1kasjaiswal@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/v1kasjaiswal" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/v1kasjaiswal" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-FF0069.svg?style=for-the-badge&logo=Instagram&logoColor=white"/>
-  </a>
-</p>
+<table width="100%">
+<tr>
+<td width="65%" valign="middle">
 
-<p align="left">
-<a href="https://medium.com/@v1kasjaiswal" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-12100E.svg?style=for-the-badge&logo=Medium&logoColor=white"/>
-  </a>
-</p>
+<div align="justify">
+<p>𝐈'𝐦 𝐚 𝐬𝐨𝐟𝐭𝐰𝐚𝐫𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫 𝐩𝐫𝐢𝐦𝐚𝐫𝐢𝐥𝐲 𝐟𝐨𝐜𝐮𝐬𝐞𝐝 𝐨𝐧 𝐛𝐚𝐜𝐤𝐞𝐧𝐝 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭, 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐑𝐄𝐒𝐓𝐟𝐮𝐥 𝐀𝐏𝐈𝐬, 𝐚𝐧𝐝 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐰𝐢𝐭𝐡 𝐦𝐢𝐜𝐫𝐨𝐬𝐞𝐫𝐯𝐢𝐜𝐞𝐬. 𝐈 𝐞𝐧𝐣𝐨𝐲 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐰𝐢𝐭𝐡 𝐍𝐨𝐝𝐞.𝐣𝐬, 𝐝𝐚𝐭𝐚𝐛𝐚𝐬𝐞𝐬, 𝐚𝐧𝐝 𝐛𝐚𝐜𝐤𝐞𝐧𝐝 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐢𝐞𝐬 𝐭𝐨 𝐛𝐮𝐢𝐥𝐝 𝐬𝐜𝐚𝐥𝐚𝐛𝐥𝐞 𝐚𝐧𝐝 𝐫𝐞𝐥𝐢𝐚𝐛𝐥𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬. 𝐈'𝐯𝐞 𝐚𝐥𝐬𝐨 𝐰𝐨𝐫𝐤𝐞𝐝 𝐨𝐧 𝐧𝐚𝐭𝐢𝐯𝐞 𝐀𝐧𝐝𝐫𝐨𝐢𝐝 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 𝐮𝐬𝐢𝐧𝐠 𝐊𝐨𝐭𝐥𝐢𝐧 𝐚𝐧𝐝 𝐉𝐞𝐭𝐩𝐚𝐜𝐤 𝐂𝐨𝐦𝐩𝐨𝐬𝐞.</p>
+<p>𝐈'𝐦 𝐚𝐥𝐰𝐚𝐲𝐬 𝐜𝐮𝐫𝐢𝐨𝐮𝐬 𝐚𝐛𝐨𝐮𝐭 𝐡𝐨𝐰 𝐭𝐡𝐢𝐧𝐠𝐬 𝐰𝐨𝐫𝐤 𝐮𝐧𝐝𝐞𝐫 𝐭𝐡𝐞 𝐡𝐨𝐨𝐝 𝐚𝐧𝐝 𝐞𝐧𝐣𝐨𝐲 𝐞𝐱𝐩𝐥𝐨𝐫𝐢𝐧𝐠 𝐧𝐞𝐰 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐢𝐞𝐬 𝐚𝐧𝐝 𝐭𝐮𝐫𝐧𝐢𝐧𝐠 𝐢𝐝𝐞𝐚𝐬 𝐢𝐧𝐭𝐨 𝐩𝐫𝐚𝐜𝐭𝐢𝐜𝐚𝐥 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬. 𝐂𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲, 𝐈'𝐦 𝐞𝐱𝐩𝐥𝐨𝐫𝐢𝐧𝐠 𝐍𝐞𝐬𝐭𝐉𝐒 𝐚𝐧𝐝 𝐞𝐱𝐩𝐞𝐫𝐢𝐦𝐞𝐧𝐭𝐢𝐧𝐠 𝐰𝐢𝐭𝐡 𝐀𝐈-𝐩𝐨𝐰𝐞𝐫𝐞𝐝 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 𝐰𝐡𝐢𝐥𝐞 𝐜𝐨𝐧𝐭𝐢𝐧𝐮𝐨𝐮𝐬𝐥𝐲 𝐥𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐚𝐧𝐝 𝐢𝐦𝐩𝐫𝐨𝐯𝐢𝐧𝐠 𝐦𝐲 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐬𝐤𝐢𝐥𝐥𝐬.</p>
+</div>
 
 </td>
-<td width="40%" valign="middle" style="border: none; padding: 30px;">
-
-<img src="./images/@melonmarklee.gif" width="100%"/>
-
+<td width="35%" valign="middle" align="center">
+  <img src="./images/2.gif" width="75%" alt="Developer Animation"/>
 </td>
 </tr>
 </table>
 
-<hr style="margin-top: 25px; border: none; height: 2px; background: linear-gradient(to right, #a9a9a9, #d9d9d9, #f2f2f2, #d9d9d9, #a9a9a9);"/>
+<hr/>
 
-<div align="center" style="margin-top: -5px;">
-  <img src="./images/512.gif" width="3%" align="middle"/>
-  <img src="./images/footer.png" width="70%" align="middle"/>
-  <img src="./images/512.gif" width="3%" align="middle"/>
+<h4>
+  𝐓𝐞𝐜𝐡 𝐒𝐭𝐚𝐜𝐤 & 𝐓𝐨𝐨𝐥𝐬 ☄️
+</h4>
+
+<table width="100%">
+  <tr>
+    <td width="300" valign="middle">𝐋𝐚𝐧𝐠𝐮𝐚𝐠𝐞𝐬</td>
+    <td width="700" valign="middle">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=python,js,ts,java,kotlin" alt="Python, JavaScript, TypeScript, Java, Kotlin"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="300" valign="middle">𝐁𝐚𝐜𝐤𝐞𝐧𝐝 & 𝐀𝐏𝐈 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭</td>
+    <td width="700" valign="middle">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=api,nodejs,express,mongoose,jwt" alt="API, Node.js, Express, Mongoose, JWT"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="300" valign="middle">𝐃𝐚𝐭𝐚𝐛𝐚𝐬𝐞𝐬 & 𝐌𝐞𝐬𝐬𝐚𝐠𝐢𝐧𝐠</td>
+    <td width="700" valign="middle">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql,mongodb,redis,rabbitmq" alt="PostgreSQL, MongoDB, Redis, RabbitMQ"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="400" valign="middle">𝐌𝐨𝐛𝐢𝐥𝐞 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭</td>
+    <td width="600" valign="middle">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=android,jetpackcompose,firebase" alt="Android, Jetpack Compose, Firebase"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="300" valign="middle">𝐓𝐨𝐨𝐥𝐬 & 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐄𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭</td>
+    <td width="700" valign="middle">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=docker,git,github,postman,vscode,androidstudio" alt="Docker, Git, GitHub, Postman, VS Code, Android Studio"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="300" valign="middle">𝐂𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐄𝐱𝐩𝐥𝐨𝐫𝐢𝐧𝐠</td>
+    <td width="700" valign="middle">
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=nestjs,langchain,mcp,huggingface" alt="NestJS, LangChain, MCP, Hugging Face"/>
+    </td>
+  </tr>
+</table>
+
+<hr/>
+
+<h4>
+  𝐆𝐢𝐭𝐇𝐮𝐛 𝐒𝐭𝐚𝐭𝐬 & 𝐀𝐜𝐭𝐢𝐯𝐢𝐭𝐲 🌱
+</h4>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=v1kasjaiswal&theme=aura" width="32%" alt="Repos per Language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=v1kasjaiswal&theme=aura" width="32%" alt="Most Commit Language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=v1kasjaiswal&theme=aura" width="32%" alt="GitHub Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=v1kasjaiswal&theme=aura&hide_border=true" width="62%" alt="GitHub Streak Stats"/>
+  <img src="./images/download.gif" width="34%" alt="Coding Animation"/>
+</p>
+
+<hr/>
+
+<h4>
+  𝐆𝐞𝐭 𝐂𝐨𝐧𝐧𝐞𝐜𝐭𝐞𝐝 🔥
+</h4>
+
+<table width="100%">
+<tr>
+<td width="600" valign="middle">
+
+<h4>𝐒𝐨𝐜𝐢𝐚𝐥𝐬</h4>
+
+<p align="left">
+  <a href="mailto:vikasjaiswal.coder@gmail.com"><img src="https://go-skill-icons.vercel.app/api/icons?i=gmail" alt="Email"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/v1kasjaiswal"><img src="https://go-skill-icons.vercel.app/api/icons?i=linkedin" alt="LinkedIn"/></a>&nbsp;&nbsp;<a href="https://www.instagram.com/v1kasjaiswal"><img src="https://go-skill-icons.vercel.app/api/icons?i=instagram" alt="Instagram"/></a>&nbsp;&nbsp;<a href="https://medium.com/@v1kasjaiswal"><img src="https://go-skill-icons.vercel.app/api/icons?i=medium" alt="Medium"/></a>
+</p>
+
+</td>
+<td width="400" valign="middle" align="center">
+  <img src="./images/@melonmarklee.gif" width="90%" alt="Connect Animation"/>
+</td>
+</tr>
+</table>
+
+<hr/>
+
+<div align="center">
+  <h3>
+    💖 𝐓𝐡𝐚𝐧𝐤 𝐲𝐨𝐮 𝐟𝐨𝐫 𝐯𝐢𝐬𝐢𝐭𝐢𝐧𝐠 𝐦𝐲 𝐆𝐢𝐭𝐇𝐮𝐛 𝐑𝐞𝐚𝐥𝐌! 𝐁𝐮𝐢𝐥𝐭 𝐰𝐢𝐭𝐡 𝐄𝐧𝐝𝐥𝐞𝐬𝐬 𝐋𝐨𝐯𝐞 💖
+  </h3>
 </div>
